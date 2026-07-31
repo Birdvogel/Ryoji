@@ -1,0 +1,17 @@
+# FKKBEACH — ドイツ語吹き替え台本
+# 1行 = 1発話（1つの区間にひも付く候補）。
+# 「#」で始まる行と空行は無視されます。
+# align ステップで、この行と元動画の発話区間を突き合わせて dub_plan.json を作ります。
+# 区間数と行数が合わない場合は dub_plan.json を手で調整してください（README参照）。
+
+Leute, ich war zum allerersten Mal in meinem Leben splitterfasernackt am Strand... kein Witz.
+Also echt, beruhig dich mal.
+Hier in Deutschland gibt's halt die FKK-Kultur.
+Es war aber ganz anders.
+Wenn ich's beschreiben müsste... ein nacktes Paradies...
+Kaum angekommen, denkste direkt so: 'Gibt's hier auch junge Leute?'
+Aber am Strand waren nur Omis.
+Aber was mich am meisten überrascht hat, war, dass echt niemand rumgegafft hat.
+Die Leute kamen einfach, um ihren Urlaub zu genießen.
+Haben halt bezahlt und sich entspannt.
+Übrigens... der, der am meisten rumgeguckt hat... das war dann wohl ich.
